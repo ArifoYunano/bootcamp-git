@@ -1,4 +1,4 @@
-# Bootcamp Devops - Repositori Latihan
+# Projek Bootcamp Git 2026 - Latihan
 Sesi Git 1## Tujuan
 Belajar git workflow lokal
 ## Senarai Arahan
